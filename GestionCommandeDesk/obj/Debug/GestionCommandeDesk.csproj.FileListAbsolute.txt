@@ -1,0 +1,40 @@
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.exe.config
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.exe
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.pdb
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.dll
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.xml
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\App.g.cs
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk_Content.g.cs
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk_MarkupCompile.cache
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.g.resources
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.Properties.Resources.resources
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionC.B06A5EB3.Up2Date
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.exe
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.pdb
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\view\MainWindow.g.cs
+C:\Users\hp\Desktop\Mes projet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\view\MainWindow.baml
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.exe.config
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.exe
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\GestionCommandeDesk.pdb
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.dll
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.xml
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\view\MainWindow.baml
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\view\MainWindow.g.cs
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\App.g.cs
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk_Content.g.cs
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk_MarkupCompile.cache
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.g.resources
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.Properties.Resources.resources
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionC.B06A5EB3.Up2Date
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.exe
+C:\Users\hp\Desktop\MesProjet\NET\GestionCommandeDesk\GestionCommandeDesk\obj\Debug\GestionCommandeDesk.pdb
